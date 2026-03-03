@@ -1,0 +1,13 @@
+filename,label,age,gender,severity,recording_location,device_type
+normal_01.wav,normal,19,M,severe,Mulago,spirometer
+normal_02.wav,normal,39,F,mild,Kampala,spirometer
+normal_03.wav,normal,39,F,severe,Kampala,spirometer
+normal_04.wav,normal,26,M,severe,Kampala,mobile_mic
+wheeze_01.wav,wheeze,17,M,severe,Mulago,mobile_mic
+wheeze_02.wav,wheeze,58,M,severe,Kampala,mobile_mic
+wheeze_03.wav,wheeze,66,M,severe,Entebbe,spirometer
+wheeze_04.wav,wheeze,11,M,severe,Entebbe,spirometer
+crackle_01.wav,crackle,63,F,mild,Mulago,spirometer
+crackle_02.wav,crackle,52,F,mild,Entebbe,spirometer
+crackle_03.wav,crackle,34,M,mild,Entebbe,mobile_mic
+crackle_04.wav,crackle,52,M,mild,Mulago,mobile_mic
